@@ -8,8 +8,8 @@
 <style>
 :root{--blue:#087eae;--navy:#073b59;--bg:#f4f7fa;--ink:#172b3a}
 *{box-sizing:border-box}body{margin:0;font-family:Arial,'Noto Sans Bengali',sans-serif;background:var(--bg);color:var(--ink)}
-header{background:linear-gradient(135deg,#056b9b,#073b59);color:white;padding:30px 18px;text-align:center}
-.brand{font-size:30px;font-weight:800;letter-spacing:.4px}.tag{margin:8px 0 0;color:#e5f5ff}
+header{background:#fff;color:#073b59;padding:18px;text-align:center;border-bottom:1px solid #dce7ef;box-shadow:0 2px 10px #17394d0a}
+.brand img{display:block;width:min(210px,55vw);max-height:155px;object-fit:contain;margin:0 auto 6px}.tag{margin:4px 0 0;color:#456579;font-weight:600}
 main{max-width:1180px;margin:0 auto;padding:22px 16px}
 .toolbar{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:20px}
 input{flex:1;min-width:220px;padding:13px 15px;border:1px solid #ccd8e1;border-radius:12px;font-size:16px}
@@ -26,7 +26,7 @@ footer{text-align:center;padding:24px 15px;color:#647887;font-size:13px}
 </style>
 </head>
 <body>
-<header><div class="brand">DenMart Bangladesh</div><p class="tag">Dental Products Catalogue</p></header>
+<header><div class="brand"><img src="denmart-logo.png" alt="DenMart Logo"></div><p class="tag">DenMart Bangladesh · Dental Products Catalogue</p></header>
 <main>
   <div class="toolbar">
     <input id="search" type="search" placeholder="পণ্যের নাম লিখে খুঁজুন..." aria-label="পণ্য খুঁজুন">
